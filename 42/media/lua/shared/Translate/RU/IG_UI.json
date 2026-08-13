@@ -1,0 +1,7 @@
+{
+  "IGUI_TankWater_Opt_Mod_Title": "Tank Water",
+  "IGUI_TankWater_Opt_Audio_Title": "Звук мотопомпы",
+  "IGUI_TankWater_Opt_Audio_Desc": "Настройка локальной громкости звуков мотопомпы, когда звуки мода включены в настройках песочницы. Не влияет на шум, привлекающий зомби.",
+  "IGUI_TankWater_Opt_PumpVolume": "Громкость мотопомпы (%)",
+  "IGUI_TankWater_Opt_PumpVolume_tt": "Локальная громкость звуков запуска, работы и остановки мотопомпы Tank Water."
+}

@@ -1,0 +1,19 @@
+{
+  "Tooltip_TankWater_RequiresPump": "Требуется: мотопомпа.",
+  "Tooltip_TankWater_RequiresPumpOn": "Требуется: запущенная мотопомпа.",
+  "Tooltip_TankWater_RequiresPumpFuel": "Требуется: бензин или биотопливо.",
+  "Tooltip_TankWater_RequiresWaterSource": "Требуется: источник воды поблизости.",
+  "Tooltip_TankWater_RequiresHose": "Требуется: перекачивающий шланг для мотопомпы.",
+  "Tooltip_TankWater_NoTankNearby": "Поблизости нет баков.",
+  "Tooltip_TankWater_NoPumpNearby": "Поблизости нет мотопомп.",
+  "Tooltip_TankWater_PumpReady": "Готова к запуску",
+  "Tooltip_TankWater_RequiresFilterCartridge": "Требуется: фильтрующий картридж.",
+  "Tooltip_TankWater_FilterDepleted": "Фильтр исчерпан. Замените фильтрующий картридж.",
+  "Tooltip_TankWater_TankEmpty": "Бак пуст.",
+  "Tooltip_TankWater_RequiresCleaningTablets": "Требуются: таблетки для очистки.",
+  "Tooltip_TankWater_TankMustBeEmptyForCleaning": "Перед очисткой бак должен быть пуст.",
+  "Tooltip_TankWater_CleanTankUntreated": "В баке находится чистая вода.\nСлейте её перед заполнением неочищенной водой.",
+  "Tooltip_TankWater_PumpSkillRequirements": "Для работы требуется:\n- Электрика ур. 1\n- Механика ур. 2\nИли знание генераторов\n(журнал, профессия «Электрик» или Электрика 3)",
+  "Tooltip_TankWater_PumpRepairRequirements": "Требуется:\n- Электрика ур. 1\n- Механика ур. 2\n- Ручные тиски\n- Отвёртка",
+  "Tooltip_TankWater_PumpDismantleRequirements": "Требуется:\n- Ручные тиски\n- Отвёртка\nДаёт: 10 опыта Механики."
+}

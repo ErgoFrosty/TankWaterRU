@@ -1,0 +1,20 @@
+{
+  "ItemName_TankWater.TankWater1200_Fluid": "Водяной бак (1200 л)",
+  "TankWater.TankWater1200_Fluid": "Водяной бак (1200 л)",
+  "ItemName_TankWater.TankWater2000_Fluid": "Водяной бак (2000 л)",
+  "TankWater.TankWater2000_Fluid": "Водяной бак (2000 л)",
+  "ItemName_TankWater.TankWater5000_Fluid": "Водяной бак (5000 л)",
+  "TankWater.TankWater5000_Fluid": "Водяной бак (5000 л)",
+  "ItemName_TankWater.TankWater10000_Fluid": "Водяной бак (10000 л)",
+  "TankWater.TankWater10000_Fluid": "Водяной бак (10000 л)",
+  "ItemName_TankWater.MotorPump": "Мотопомпа",
+  "TankWater.MotorPump": "Мотопомпа",
+  "ItemName_TankWater.PumpTransferHose": "Перекачивающий шланг",
+  "TankWater.PumpTransferHose": "Перекачивающий шланг",
+  "ItemName_TankWater.PumpTransferHoseLarge": "Перекачивающий шланг (большой)",
+  "TankWater.PumpTransferHoseLarge": "Перекачивающий шланг (большой)",
+  "ItemName_TankWater.FilterCartridge": "Фильтрующий картридж",
+  "TankWater.FilterCartridge": "Фильтрующий картридж",
+  "ItemName_TankWater.CleaningTablets": "Таблетки для очистки",
+  "TankWater.CleaningTablets": "Таблетки для очистки"
+}
